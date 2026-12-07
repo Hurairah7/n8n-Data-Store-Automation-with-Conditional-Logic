@@ -1,0 +1,2 @@
+# n8n-Data-Store-Automation-with-Conditional-Logic
+Created an n8n workflow that retrieves people records from the n8n Data Store when manually executed. It prepares data with Edit Fields, checks a condition using an If node, and routes records through true and false branches for field updates. This project demonstrates data retrieval, conditional logic, and workflow automation skills for daily use.
